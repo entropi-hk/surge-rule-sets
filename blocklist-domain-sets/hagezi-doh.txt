@@ -549,6 +549,7 @@
 .agh.workfordemo.co.in
 .cipherdns.co.za
 .crusnik80.co.za
+.dnsadguard.co.uk
 .pooblet.co.za
 .rmdns26.co.uk
 .sbdns.co.in
@@ -590,7 +591,6 @@
 .host94.rheingold.com.ua
 .dns.rkjha.com.np
 .cloud.securifi.com.my
-.dns.sktr.com.tr
 .dns.snaketech.com.br
 .adg.spacework.com.mx
 .doh.viatech.com.tw
@@ -964,7 +964,6 @@
 .takhtakh.domyah.net
 .dns.doserver.top
 .dns.dotnet.win
-.family.dns.doubleangels.com
 .dotserver.douyucdn.cn
 .dns35.allone.dpdns.org
 .adguard.llf520.dpdns.org
@@ -1178,10 +1177,6 @@
 .v3.passby.eu.org
 .kr.pigs.eu.org
 .dns.wantfreedom.eu.org
-.pan.yuhui.eu.org
-.t.yuhui.eu.org
-.v.yuhui.eu.org
-.www.yuhui.eu.org
 .ad-blocking.eu.org
 .adguard-dns.eu.org
 .arashi.eu.org
@@ -1196,6 +1191,7 @@
 .tartanbahn.eu.org
 .v2rich.eu.org
 .yanggan.eu.org
+.yuhui.eu.org
 .exns1.exalto.nu
 .dns.exhome.pl
 .adguard.eximpius.xyz
@@ -1937,7 +1933,6 @@
 .doh.us.moe.tips
 .adguard.mokocup.dev
 .dns.molinero.dev
-.naganohara-yoimiya.momokko.moe
 .dns.momou.ch
 .zrh1-ns01.monzoon.net
 .dns.moog.sh
@@ -2432,7 +2427,6 @@
 .ad.r60.pl
 .resolve2.r9x.cc
 .h.ra3.in
-.jpser.ra3.us
 .dns.rabbitdns.org
 .family.rabbitdns.org
 .security.rabbitdns.org
@@ -2637,7 +2631,6 @@
 .ns.solutionsbest.de
 .388024.vm.spacecore.network
 .adguard.spaceindex.net
-.adguard.spankula.xyz
 .lomoff.spb.ru
 .wifrousl.spdns.de
 .doh-01.spectrum.com
@@ -2672,7 +2665,7 @@
 .adguard.streamlas.fr
 .dns.streamsmoke.com
 .dns.streamvine.app
-.www.vpn.stroialliance.com
+.vpn.stroialliance.com
 .dns.struchkov.dev
 .dns.stud.cloud
 .la-doh.stuptech.com
@@ -3417,7 +3410,6 @@
 .paradise-human.shop
 .pashagame456.com
 .paskam.xyz
-.pcgo.fun
 .pdnssrvagh.online
 .pepetio.xyz
 .pers-dns.com
