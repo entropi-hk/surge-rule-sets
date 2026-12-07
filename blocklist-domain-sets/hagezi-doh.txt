@@ -326,6 +326,7 @@
 .justhost.bedro.cloud
 .cloud.beerloga.su
 .ns.beerun.ru
+.adguard.beliefanx.cn
 .dns.belnet.be
 .adblock.benmeyer.net
 .dns.bermeitinger.eu
@@ -618,6 +619,7 @@
 .doh.controld.com
 .freedns.controld.com
 .dns.conversoempire.tech
+.dns.cooldns.one
 .dns.cooluc.com
 .dns.corefusion.xyz
 .doh.cornes.me
@@ -1062,7 +1064,6 @@
 .maximroot.duckdns.org
 .mipelinusa.duckdns.org
 .morgenegg.duckdns.org
-.murzmdns.duckdns.org
 .mycactus.duckdns.org
 .mycloud-dns.duckdns.org
 .mynikdns.duckdns.org
@@ -2028,7 +2029,6 @@
 .dns.vmath.my.id
 .be2aja.my.id
 .edns.my.id
-.zapranet.my.id
 .vds2380673.my-ihor.ru
 .dns.my-softwares.me
 .adghres.my1stps.ru
@@ -2800,6 +2800,7 @@
 .adguard.tetnet.net
 .playjp2.texaslaptoprepair.com
 .cloud.tezoi.com
+.dns.theazizi.ir
 .dns.thebuckners.org
 .dns.thedayg0ne.ru
 .guard.thefather.cloud
