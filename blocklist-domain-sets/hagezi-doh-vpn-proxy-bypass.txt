@@ -84,6 +84,7 @@
 .dns.52306.org
 .dns.5273.ltd
 .www-vpn.52oupa.com
+.194-63.aghaee.54-65-43-p.ir
 .adguard2.546413.xyz
 .bwg.559299366.xyz
 .dc39.559299366.xyz
@@ -113,7 +114,6 @@
 .dot.886675.xyz
 .dns.886886886.xyz
 .dns.888654.xyz
-.avataro.8keymond.site
 .arts.field.8tb.net
 .arches-srv1.8ws.net
 .arches-srv2.8ws.net
@@ -130,7 +130,6 @@
 .dns.985900.xyz
 .ddd.999369.xyz
 .dns.9999.sg
-.9ir.9ui.ir
 .dns.a47.me
 .doh.aaaab3n.moe
 .us.aab.im
@@ -400,7 +399,6 @@
 .dns.anon.no
 .a-regist.anondns.net
 .appleicloud.anondns.net
-.download.antenna-mzt.live
 .dns2.anuar.me
 .secure.anudeep.me
 .adbox-v10.any64.de
@@ -448,10 +446,9 @@
 .gany40.ashwren.xyz
 .lemonsolar.ashwren.xyz
 .malopo59.ashwren.xyz
-.otter.ashwren.xyz
+.orbit.ashwren.xyz
 .palm.ashwren.xyz
 .slatebay.ashwren.xyz
-.stargarden.ashwren.xyz
 .doh.asli.id
 .dns.dns.asovarenko.ru
 .dns.asterimoon.com
@@ -580,7 +577,7 @@
 .dns.bad-taste.app
 .filter.badbotdev.xyz
 .safe-guard.badbotdev.xyz
-.m3.badwwiwn.win
+.m2.badwwiwn.win
 .dns.bai0012.com
 .dnscdn.bai0012.com
 .httpdns.baidu.com
@@ -741,6 +738,7 @@
 .dns.cahlen.com
 .aduhai.caksono.com
 .dns.caliph.dev
+.a2.callofdutyc.com
 .tor.calyxinstitute.org
 .9thballs.camdvr.org
 .bananakun.camdvr.org
@@ -1918,7 +1916,6 @@
 .safedns.allover.co.za
 .safedns2.allover.co.za
 .hi.asabaniat.co.uk
-.host.bahraman.co.uk
 .adguard.cell.co.id
 .dns.chaosen3.co.uk
 .ir.closcloud.co.uk
@@ -1926,21 +1923,26 @@
 .dns-02.computerservices.co.nz
 .adg.datamatter.co.za
 .pihole.datamatter.co.za
+.tazenafas.dingi3.co.uk
 .im.dumaniltd.co.uk
 .dns.eliv.co.kr
 .mci.ertasf.co.uk
 .moon.fanzon.co.uk
 .room.fanzon.co.uk
 .hope.fastprx.co.uk
+.its.fastprx.co.uk
 .my.fastprx.co.uk
 .ir-landofgods.fourie.co.uk
-.ir-ourmainland.fourie.co.uk
 .gn-z11.franscois.co.za
 .dns.gayanalysing.co.uk
 .dns.gi.co.id
+.for.you.goooalir.co.uk
 .ava.goooalir.co.uk
+.azadi.goooalir.co.uk
+.baran.goooalir.co.uk
 .behtarin.goooalir.co.uk
 .cr777.goooalir.co.uk
+.for-iran.goooalir.co.uk
 .from.goooalir.co.uk
 .joje.goooalir.co.uk
 .leomessi.goooalir.co.uk
@@ -1949,10 +1951,15 @@
 .napoli.goooalir.co.uk
 .narooo.goooalir.co.uk
 .nigan.goooalir.co.uk
+.paydar.goooalir.co.uk
 .sefid.goooalir.co.uk
+.soh5.goooalir.co.uk
+.soheil.goooalir.co.uk
 .tassian.goooalir.co.uk
+.vasle.goooalir.co.uk
 .tech.gooodrat.co.uk
 .ccc.horizon555.co.uk
+.one.horizon555.co.uk
 .ag.hostme.co.il
 .support.infinityhalo.co.uk
 .sammyspawnedhotspot.keriss.co.id
@@ -1963,12 +1970,12 @@
 .guard.lumusimc.co.uk
 .dns.moklav.co.jp
 .puot.mozitop.co.uk
-.ving.mozitop.co.uk
 .bimeh.my-moon.co.uk
 .dns.neilzone.co.uk
 .ns02.nerdytechgeeks.co.za
 .home.norvrandt.co.uk
 .hide.novcae.co.uk
+.mmdf.novcae.co.uk
 .arthi.rajmohan.nowhearthis.co.uk
 .apple11.nowhearthis.co.uk
 .opsecmastur.nowhearthis.co.uk
@@ -1977,13 +1984,14 @@
 .you.pelastic.co.uk
 .jadaid.pspro9.co.uk
 .dns.rawalker.co.nz
+.speed.runserver.co.uk
 .hide.sincevidaokthen.co.uk
 .iphone.sincevidaokthen.co.uk
+.melli.sincevidaokthen.co.uk
 .pr.sincevidaokthen.co.uk
 .roto.sincevidaokthen.co.uk
 .samecore.sincevidaokthen.co.uk
 .dns.skuy.co.id
-.dns.speed-benz.co.uk
 .premium.speed-benz.co.uk
 .dns.spil.co.id
 .dns.srinivasrao.co.in
@@ -1994,8 +2002,8 @@
 .dns.unknown-universe.co.uk
 .dns.walshnet.co.uk
 .agh.workfordemo.co.in
+.redflag.yazaebalsyadelatproxy.co.uk
 .10bestvpn.co.uk
-.3etare.co.uk
 .accessvpn.co.uk
 .akashiro.co.id
 .antidnsvpn.co.cc
@@ -2021,15 +2029,18 @@
 .naznazi.co.uk
 .ninjaproxy.co.uk
 .noblocc.co.uk
+.nocloudnew.co.uk
 .nordvpn.co.il
 .nordvpn.co.uk
 .nordvpn.co.za
 .pooblet.co.za
 .proxify.co.uk
 .proxyserver.co.in
+.ram7.co.uk
 .readingforfun.co.com
 .rfastvpn.co.cc
 .rmdns26.co.uk
+.rudmoain.co.uk
 .safesurfer.co.nz
 .sbdns.co.in
 .secvpnproxy.co.cc
@@ -2038,7 +2049,6 @@
 .surfshark.co.uk
 .surfshark.co.za
 .surfvpn.co.cc
-.termsnal.co.uk
 .tigervpns.co.uk
 .uk-proxy.co.uk
 .unblocksites.co.uk
@@ -2052,7 +2062,6 @@
 .vpnofanti.co.cc
 .vpnoffice.co.cc
 .windler.co.uk
-.yastatic.co.uk
 .ag.coco-tama-hoiku.com
 .block.coconut.id
 .dns.codarbyte.de
@@ -2426,7 +2435,6 @@
 .googolclasroom.dob.jp
 .pleaseworkughhfd.dob.jp
 .dns.dobre.pt
-.5.rotate.doge.motorcycles
 .o2.doge.motorcycles
 .o3.doge.motorcycles
 .myfreedns.dogsmedia.de
@@ -2804,6 +2812,7 @@
 .dns.ekinao.com
 .dd.elashri.net
 .hole.elbschloss.xyz
+.web.eldoradou.living
 .dns.electrotm.org
 .pdns.elecura.net
 .dns.elemental.software
@@ -3066,6 +3075,7 @@
 .yin.flyzhouyc.win
 .schoolnotes.followork.net
 .gateway.fomichev.cloud
+.sop1.foodpatuy.ir
 .rf4.forestberrypi.com
 .www-rf4.forestberrypi.com
 .proxy.forkbomb.xyz
@@ -3258,7 +3268,6 @@
 .vps.grussenmeyer.com
 .gamgasyoppakuteri-zenttodabi.gslb.info
 .dns.gsmseti.net
-.ir.gta.cx
 .dns.guard.io
 .dns.guardmydns.com
 .dns2.guidocioni.it
@@ -3311,6 +3320,7 @@
 .ordns.he.net
 .17fh.masi.ir.he6fhd.ru
 .731.masi.ir.he6fhd.ru
+.995.masi.ir.he6fhd.ru
 .dh1.masi.ir.he6fhd.ru
 .kkop.masi.ir.he6fhd.ru
 .s8dja5.masi.ir.he6fhd.ru
@@ -3328,13 +3338,15 @@
 .brook.heronglade.space
 .drift.heronglade.space
 .ferngem.heronglade.space
+.finch.heronglade.space
+.flintlark.heronglade.space
 .grovelark.heronglade.space
 .haven.heronglade.space
 .iris.heronglade.space
 .jadepetal.heronglade.space
 .lily.heronglade.space
 .linenharbor.heronglade.space
-.moon.heronglade.space
+.lumen.heronglade.space
 .oasisprairie.heronglade.space
 .petal.heronglade.space
 .petalcinder.heronglade.space
@@ -3356,7 +3368,6 @@
 .jpdns.hker.me
 .dd.hlm.ovh
 .dns.hm8.ru
-.nirbytesovercloaked.ho-danone.id
 .adguard.hoangcongchuc.com
 .dns.hocit.xyz
 .pihole1.hoerli.net
@@ -3441,7 +3452,6 @@
 .dns.iamanuragh.in
 .dns.iamninja.ru
 .sec.iamninja.ru
-.mizban-p.iaubpanel.info
 .dns-public.ibakerserver.pt
 .link-five.ibewlocalzero.com
 .link-four.ibewlocalzero.com
@@ -3603,7 +3613,6 @@
 .doh.iqiyi.com
 .dns2.iranet.click
 .dns.irk38.net
-.proxy.irmnets.com
 .dns.irumatech.com
 .dns1.irumatech.com
 .daydreaming.is-a.software
@@ -3616,6 +3625,7 @@
 .safedns.isgood.host
 .wg-ag.isgood.host
 .dns.islandnet.com
+.cdn.powertull.it.com
 .abc123.welltypers.it.com
 .6741.it.com
 .goodfast.it.com
@@ -3771,6 +3781,7 @@
 .nickel.klinikfysik.dk
 .rally.kllevr.com
 .adguard.kngnet.de
+.russia.knox-proxy.world
 .dns.knyfie.com
 .dns.kobo.dev
 .doh.koduarve.ee
@@ -3895,7 +3906,6 @@
 .africadns1.liquidtelecom.net
 .africadns2.liquidtelecom.net
 .dns.listo.click
-.hair.lite64.pro
 .dns.lithvik.com
 .dns.litong.dev
 .blade.lixd.club
@@ -3942,12 +3952,13 @@
 .v971850.macloud.host
 .dns.mafyuh.io
 .mimir.magicaobscura.de
-.fonix.mahdibeir.ir
+.mahsa-khanom.mahastim-57-232.ir
 .dns.mahiro.online
 .adhome.maige.fun
 .dnsserver.mailchan.eu
 .dns.maitrekuc.fr
 .dns.malhuda.com
+.hey.mamadkhatar.com
 .dns.mandre.dev
 .adguard.manmademagic.com
 .dns.maolaohei.xyz
@@ -3997,15 +4008,15 @@
 .httpdnsmultiapi.meituan.com
 .httpdnsmultiapivip.meituan.com
 .httpdnsvip.meituan.com
+.113h1.ir.ir.ir.meli-n12.info
 .1719ph1a.ir.ir.ir.meli-n12.info
-.plo.ir.ir.ir.meli-n12.info
 .s47n.ir.ir.ir.meli-n12.info
 .s7n.ir.ir.ir.meli-n12.info
 .sn.ir.ir.ir.meli-n12.info
 .21.mmd1.meli-n12.info
 .236f1.mmd1.meli-n12.info
 .3621.mmd1.meli-n12.info
-.hs7s1as.ir.meli-n13.info
+.22s.ir.meli-n13.info
 .j4y7nf.ir.meli-n13.info
 .j7nf.ir.meli-n13.info
 .jy7nf.ir.meli-n13.info
@@ -4013,7 +4024,6 @@
 .testaghome.meshkov.info
 .dns.mestdag.fr
 .proxy.meyntbal.my
-.web.meyntbal.my
 .dns.mfud.net
 .dns.mh4ckt3mh4ckt1c4s.xyz
 .esel.stusta.mhn.de
@@ -4080,6 +4090,7 @@
 .ns.mtsoln.com
 .dns.muellerstech.de
 .dns.multi30.pl
+.status.munfa.ir
 .server.api.mur-mur.cv
 .api.com.mur-mur.cv
 .dns.murgi.de
@@ -4179,6 +4190,7 @@
 .croceate.mywire.org
 .dnsmm.mywire.org
 .graf.mywire.org
+.lemonmoss45.mywire.org
 .schooltechreadong.mywire.org
 .x-fg-gg-g-f.mywire.org
 .dns.mzjtechnology.com
@@ -4579,6 +4591,7 @@
 .adguard.pangerl.it
 .dns.panszelescik.pl
 .dns-ovh.panszelescik.pl
+.canyon.paperteapot.com
 .crest.paperteapot.com
 .dns.pari.network
 .dns.parsly.tech
@@ -4689,6 +4702,7 @@
 .ny.pramanik.com
 .office.pramanik.org
 .dns2.prima-solusindo.com
+.tg.primeperformance.space
 .arnavisacutiepatootie.princess.cool
 .agh.printk.info
 .las-vegas.privacy-dns.pw
@@ -4799,6 +4813,7 @@
 .doh.rasmusminde.dk
 .emby.rasp.tv
 .ultramatheducation.raspberryip.com
+.ravan-sayeh.ravangroup.xyz
 .ns2.ravdns.com
 .dns.rayanbab.com
 .azure.razor1911.xyz
@@ -4807,6 +4822,7 @@
 .1.rdnls.ru
 .www-p.reaper.mx
 .hk.reaticle.com
+.tg3.rebirthconnect.com
 .dns.redroot.cc
 .dns.redvau.lt
 .cdn.refined.pro
@@ -4864,6 +4880,10 @@
 .vps1.rootax.org
 .vps2.rootax.org
 .api.ir.rotinwest.com
+.iran.ir.rotinwest.com
+.random.ir.rotinwest.com
+.sanjesh.ir.rotinwest.com
+.webo.ir.rotinwest.com
 .dns.rotunneling.net
 .bzndkv.route64.de
 .dasfh.route64.de
@@ -4977,7 +4997,6 @@
 .forzalaquila.servebeer.com
 .privatnas.servebeer.com
 .doh.serverhost.no
-.node3.serverix.cloud
 .adguard.servernation.xyz
 .node9.servernode.store
 .adguard.serverrune.be
@@ -4990,7 +5009,6 @@
 .www-8.shaammy.ir
 .d2.shabi.icu
 .purpose.shamanlanding.org
-.api.google.com.shansibezanim-co.cfd
 .dns.shareworx.net
 .wedgdh.wefds.sharptutor.net
 .dns.shaw.ca
@@ -5040,6 +5058,7 @@
 .selenite.skys.day
 .55gms.skysthelimit.dev
 .selenite.skysthelimit.dev
+.faq.slamawna.info
 .dns.sledge.cc
 .homeguard.sleziona.org
 .sdfklsfdafopk.aiskdljf.slidersgy.com
@@ -5336,11 +5355,8 @@
 .nidns.tehnopron.org
 .family.dns.teknoholistik.com
 .77z.telehelp.top
+.apex.telehelp.top
 .ext.telehelp.top
-.io.telehelp.top
-.net88.telehelp.top
-.ozzy.telehelp.top
-.star.telehelp.top
 .turbo.telehelp.top
 .dns.telekom.de
 .d51538618.access.telenet.be
@@ -5509,6 +5525,7 @@
 .dns.b.ttlme.org
 .doh.ibr.cs.tu-bs.de
 .dns.tuankhaiit.com
+.cdn.turboass.live
 .vpn.turbofast.io
 .xtbfsr.turbofast.io
 .nat64.tuxis.nl
@@ -5796,6 +5813,7 @@
 .dns1.wyss.network
 .cors.x2u.in
 .rammerhead.x443.pw
+.tg2.x6.homes
 .adguard.x88x.xyz
 .adguard.xandersalarie.com
 .adb-home.xaoimoon.fr
@@ -6046,6 +6064,7 @@
 .2fastsurfer.eu
 .2fastsurfer.us
 .2fzyr9m1.com
+.2govpn.com
 .2khngrcg.com
 .2mvplcom.com
 .2poigv.xyz
@@ -6591,6 +6610,7 @@
 .anonypost.com
 .anonyproxy.biz
 .anonysurf.com
+.antenna-mzt.live
 .antgain.app
 .anti-pkn-vpn.com
 .antipodeantarot.com
@@ -6681,7 +6701,6 @@
 .arenaproxy.xyz
 .argovpn.com
 .ariadnevpn.xyz
-.aridia.ru
 .arisaka.io
 .ark.to
 .armouryvpn.xyz
@@ -6690,7 +6709,6 @@
 .artclass.lol
 .artclass.site
 .artemis.bar
-.artzxcb1000.info
 .as-stats.com
 .asback.xyz
 .asbdgef.com
@@ -7573,7 +7591,6 @@
 .cdncave.top
 .cdnchangjinglu.top
 .cdnchunqiu.top
-.cdncoast.com
 .cdncrest.org
 .cdndotu.top
 .cdnexpress.art
@@ -7595,6 +7612,7 @@
 .cdnonedge.org
 .cdnpaopaogou.top
 .cdnpaopaoyun.top
+.cdnpulse.org
 .cdnshandian.top
 .cdnsurf.org
 .cdntanz.top
@@ -8789,6 +8807,7 @@
 .fantasyhollow.com
 .faradns.net
 .faradns2.net
+.farewellkou.click
 .farnaughty.com
 .farzadprx.ir
 .fashionstyleshop.online
@@ -9099,6 +9118,7 @@
 .files-ded.com
 .filesdownloader.com
 .filterbypass.me
+.finalbreaths.xyz
 .finalgo.app
 .finalgo.dev
 .finchvpn.com
@@ -9458,6 +9478,7 @@
 .getproton.me
 .getproxyapp.com
 .getproxylist.com
+.getproxystudio.com
 .getstash.org
 .getsurfboard.org
 .gettwifi.com
@@ -9612,7 +9633,6 @@
 .gqwtlaz.com
 .graef.in
 .graltexo.com
-.gram.blog
 .grammarhelpers.com
 .grandcinemachat.org
 .grandjuniperpark.com
@@ -10260,6 +10280,7 @@
 .iditinahuipidorasidagga.net
 .idleforest.com
 .idlepay.io
+.ieatwaffles.xyz
 .ieplcloud.net
 .ifejwgt.com
 .igenuinelyneed.help
@@ -10594,6 +10615,7 @@
 .jumpjumpvpn.help
 .jumpowl.com
 .jumpthewall.net
+.jumpvpn.homes
 .jumpvpn.mom
 .juniorvpn.xyz
 .juproxy.com
@@ -10680,7 +10702,6 @@
 .keeplian.net
 .kejifenxiang.com
 .kellerbier-home.com
-.kelviro.ru
 .kelvpn.com
 .kemonofox.com
 .kennethhuang.com
@@ -10736,6 +10757,7 @@
 .knvpn.net
 .knwzmdqa.com
 .kny666.com
+.ko-18948-tr.xyz
 .koapnd.com
 .kokesh.se
 .kolavpn.win
@@ -11337,6 +11359,7 @@
 .lzarflbw.com
 .m1dv65c8.com
 .m21nhiny.com
+.m247-br-01.live
 .m2bw3p7s.com
 .m7x2hdre.com
 .m9ynqi6d.com
@@ -11495,6 +11518,7 @@
 .metrovpn.mobi
 .metrovpn.net
 .metrovpn.xyz
+.meuproxy.com
 .mexi.lol
 .mexi.rest
 .mfho.cc
@@ -12165,7 +12189,6 @@
 .onedashvpn.online
 .onedns.net
 .onelight.cc
-.oneproxy.xyz
 .onesy.top
 .onevpn.com
 .onion.cab
@@ -12259,7 +12282,6 @@
 .ovpnspider.com
 .owlproxy.com
 .owlvpn.net
-.owner-explain.top
 .owrqqrpeit5w.online
 .oxylabs.io
 .oystervpn.com
@@ -13087,6 +13109,7 @@
 .repogoogle.com
 .repsdemo.online
 .resisttake.com
+.resolver.arpa
 .restaurantgift.us
 .restena.lu
 .rethinkdns.com
@@ -13417,6 +13440,7 @@
 .shendengjiasu.com
 .shflora.com
 .shieldvpn.org
+.shifter.io
 .shiftpebble.com
 .shiftvertex.com
 .shiftvocal.com
@@ -13941,6 +13965,7 @@
 .tecworx.at
 .tejiass.com
 .teknorota.com
+.teledomen.lol
 .telex.app
 .telleport.me
 .tellmar.com
@@ -14504,6 +14529,7 @@
 .v2rayng.org
 .v2raytan.ru
 .v2raytun.com
+.v2raytun.me
 .v2raytunvpn.app
 .v2rayu.org
 .v2speedappcreator.space
@@ -15477,6 +15503,7 @@
 .yafzz.net
 .yagopick.com
 .yahagi.vip
+.yakarimabad.online
 .yakutvpn.site
 .yandexapi.online
 .yangfan73.net

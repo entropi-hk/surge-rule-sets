@@ -3148,7 +3148,6 @@
 .applied-privacy.net
 .arashi.solutions
 .arcticstorm.ru
-.aridia.ru
 .askordom.ru
 .atris.cyou
 .atsilva.link
@@ -3271,6 +3270,7 @@
 .fanscloud.net
 .faradns.net
 .faradns2.net
+.farewellkou.click
 .fee4alpha.win
 .fezgate.ovh
 .fr37c1.ovh
@@ -3346,6 +3346,7 @@
 .kilabit.info
 .kjmserwis.pl
 .knight1.de
+.ko-18948-tr.xyz
 .kokesh.se
 .kombaina.com
 .komo4ek.ru
