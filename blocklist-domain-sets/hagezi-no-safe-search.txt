@@ -33,7 +33,6 @@
 .search.internetsucks.net
 .search.ipsys.bf
 .search.kokomo.cloud
-.search.laksith.dev
 .whoogle.lunar.icu
 .searx.mastodontech.de
 .searx.mha.fi
@@ -98,6 +97,5 @@
 .searx.si
 .searx.space
 .searx.work
-.searxng.biz
 .wiby.me
 .xo.wtf
