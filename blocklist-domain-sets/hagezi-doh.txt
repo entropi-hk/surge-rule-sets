@@ -1828,7 +1828,6 @@
 .dns.libost.xyz
 .us.libost.xyz
 .doh.libredns.gr
-.doh.libredns.org
 .dot.libredns.gr
 .dns.lildinosaur.com
 .dns.lilith.cloud

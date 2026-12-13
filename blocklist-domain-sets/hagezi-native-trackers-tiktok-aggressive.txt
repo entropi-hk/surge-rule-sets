@@ -26,12 +26,10 @@
 .gpm-mon-va-useast1a.byteoversea.com
 .gpm-mon-va-useast2a.byteoversea.com
 .log.byteoversea.com
-.log-tiktok.byteoversea.net
 .log15.byteoversea.com
 .log16.byteoversea.com
 .maliva-mcs.byteoversea.com
 .maliva-mcs-useast2a.byteoversea.com
-.mcs-tiktok.byteoversea.net
 .mon.byteoversea.com
 .mon-csj-maliva-ios.byteoversea.com
 .mon-va.byteoversea.com
@@ -104,7 +102,6 @@
 .mediation-gab-normal-sg.capcutapi.com
 .mon.capcutapi.us
 .mon-boot.capcutapi.com
-.mon-ee.capcutapi.com
 .mon-sg.capcutapi.com
 .mon-v2-boot.capcutapi.com
 .mon-va.capcutapi.com
@@ -267,8 +264,6 @@
 .analytics16-normal-useast5.tiktokw.us.edgesuite.net
 .analytics16-normal-useast8.tiktokw.us.edgesuite.net
 .mcs.tiktokw.us.edgesuite.net
-.mon16-normal-useastred.tiktokv.eu.homeonair.net
-.mcs16-normal-useastred.tiktokw.eu.homeonair.net
 .p16-ad-va.ibyteimg.com
 .p16-capcut-sg.ibyteimg.com
 .p16-capcut-sign-sg.ibyteimg.com
@@ -277,8 +272,6 @@
 .p19-ad-sg.ibyteimg.com
 .p19-ttam-sg.ibyteimg.com
 .p19-ttam-va.ibyteimg.com
-.log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-.log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 .tiktok-perf.mncdn.com
 .rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 .abtest-ch.snssdk.com
@@ -317,7 +310,7 @@
 .vas-hl-x.snssdk.com
 .vcl-brain.snssdk.com
 .xlog.snssdk.com
-.mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
+.log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 .rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 .ads.in.tiktok.com
 .ads.us.tiktok.com
@@ -355,6 +348,7 @@
 .analytics16-normal-alisg.tiktok.com
 .business-api.tiktok.com
 .location.tiktok.com
+.location-i18n.tiktok.com
 .mcs-i18n.tiktok.com
 .mcs-sg.tiktok.com
 .mcs-va.tiktok.com
@@ -363,7 +357,6 @@
 .mssdk-quic-sg.tiktok.com
 .mssdk-sg.tiktok.com
 .mssdk-va.tiktok.com
-.mcs.tiktok-row.net
 .p16-ad-va.tiktokcdn.com
 .p16-tiktok-ads-sg.tiktokcdn.com
 .p16-ttam-va.tiktokcdn.com
@@ -622,8 +615,6 @@
 .log22-normal-zr.tiktokv.com
 .log22-normal-zr-alisg.tiktokv.com
 .log22-normal-zr-useast1a.tiktokv.com
-.log3-normal-c-alisg.tiktokv.com
-.log3-normal-c-useast1a.tiktokv.com
 .log31-normal.tiktokv.com
 .log31-normal-alisg.tiktokv.com
 .log31-normal-no1a.tiktokv.eu
@@ -971,7 +962,6 @@
 .log-va-us-looki.capcutapi.com.ttdns2.com
 .mediation-gab-normal-sg.capcutapi.com.ttdns2.com
 .mon-boot.capcutapi.com.ttdns2.com
-.mon-ee.capcutapi.com.ttdns2.com
 .mon-sg.capcutapi.com.ttdns2.com
 .mon-v2-boot.capcutapi.com.ttdns2.com
 .mon-va.capcutapi.com.ttdns2.com
