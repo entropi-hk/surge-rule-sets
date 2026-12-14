@@ -57,7 +57,6 @@
 .0x.no
 .100mountain.com
 .10dv.com
-.10x.es
 .120v.ac
 .123ddns.com
 .1337.cx
@@ -1501,7 +1500,6 @@
 .ro.lt
 .robinhud.com
 .robot-armies.com
-.rockingwranchinc.com
 .ron.si
 .root.sx
 .root64.de
@@ -1739,7 +1737,6 @@
 .ucvradio.cl
 .udp64.de
 .ufcfan.org
-.ufodns.com
 .ugo.si
 .uicp.cn
 .uicp.fun
