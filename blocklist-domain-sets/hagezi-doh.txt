@@ -645,7 +645,6 @@
 .gc.cyberbeta.cn
 .nanopi.cybergroove.net
 .dns.cybertonic.tech
-.dns2.cybrespace.net
 .dns.cynthialabs.net
 .nextcloud.d-alahmad.de
 .dns.d365.in
@@ -743,6 +742,7 @@
 .k03.dedyn.io
 .unraid.dedyn.io
 .dns.deekshith.in
+.public.deepdns.net
 .doh.defaultroutes.de
 .de.deghy.ir
 .dns.dekedin.me
@@ -840,7 +840,6 @@
 .dus03.dnscry.pt
 .eyg01.dnscry.pt
 .fet02.dnscry.pt
-.fnt01.dnscry.pt
 .fra01.dnscry.pt
 .fra02.dnscry.pt
 .geg01.dnscry.pt
@@ -867,7 +866,6 @@
 .lax01.dnscry.pt
 .lax02.dnscry.pt
 .lis01.dnscry.pt
-.lis02.dnscry.pt
 .llk01.dnscry.pt
 .lon01.dnscry.pt
 .los02.dnscry.pt
@@ -876,7 +874,6 @@
 .mci01.dnscry.pt
 .mel01.dnscry.pt
 .mia01.dnscry.pt
-.mil01.dnscry.pt
 .moe01.dnscry.pt
 .mow01.dnscry.pt
 .mrs01.dnscry.pt
@@ -912,7 +909,6 @@
 .tpa01.dnscry.pt
 .tpe01.dnscry.pt
 .trf01.dnscry.pt
-.tsm01.dnscry.pt
 .tsr01.dnscry.pt
 .tuu01.dnscry.pt
 .tyo01.dnscry.pt
@@ -1967,7 +1963,6 @@
 .dns.moondip.net
 .dns.moonssif.com
 .dns.moonwx.net
-.e23a.mooo.com
 .feellike.mooo.com
 .helsh0ru5.mooo.com
 .riga91197.mooo.com
@@ -2177,6 +2172,7 @@
 .dns1.ntus.io
 .dns.nubecita.biz
 .dns2.nubecita.biz
+.doh.nudns.com
 .doh.nukys.ca
 .irgrdns.nullapp.xyz
 .dns.nullgate.net
@@ -2369,7 +2365,6 @@
 .dns.privateservices.pro
 .de.dns.privex.io
 .nl.dns.privex.io
-.dns.valbatos.pro.vn
 .home.promteh37.ru
 .adg.proprietarypenguin.com
 .dns.proprietarypenguin.com
@@ -3022,6 +3017,7 @@
 .dns.youni.win
 .fei.youtop.top
 .dus.ysbs.uk
+.doh.yspv.ru
 .dns.ytpom.ru
 .dns2.ytpom.ru
 .dns.yu.dev
