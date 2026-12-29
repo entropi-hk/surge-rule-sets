@@ -703,20 +703,14 @@
 .doh.bortzmeyer.fr
 .cloudns.bosco.ovh
 .mathislif.e.bostoncareercounselor.com
-.scienc.eislife.bostoncareercounselor.com
 .g.eometryislife.bostoncareercounselor.com
-.mathisli.fe.bostoncareercounselor.com
 .sc.ienceislife.bostoncareercounselor.com
 .mathisl.ife.bostoncareercounselor.com
-.science.islife.bostoncareercounselor.com
-.ma.thislife.bostoncareercounselor.com
 .freedih.bostoncareercounselor.com
-.geometryislife.bostoncareercounselor.com
 .login.bostoncareercounselor.com
 .mathislife.bostoncareercounselor.com
 .school.bostoncareercounselor.com
 .studystuff.bostoncareercounselor.com
-.thatswhattheywantyoutothink.bostoncareercounselor.com
 .pakupaku.bounceme.net
 .lenz.bouncers4rent.com
 .dns.bovat.net
@@ -749,6 +743,7 @@
 .dns.brono.cloud
 .blooket.broomleigh.org
 .goguardian.broomleigh.org
+.linewize.broomleigh.org
 .schoolwork.broomleigh.org
 .81.brudnowski.eu
 .81xyz.brudnowski.eu
@@ -1974,6 +1969,7 @@
 .sefid.goooalir.co.uk
 .ag.hostme.co.il
 .support.infinityhalo.co.uk
+.hcpss.keriss.co.id
 .sammyspawnedhotspot.keriss.co.id
 .dns.kloiber.co.at
 .dns2.kloiber.co.at
@@ -2439,7 +2435,6 @@
 .takhtakh.domyah.net
 .watch-dexter.or-you-now.donciccio.net
 .gpthinker.donghaiji.com
-.toocoolforschool.donhoo.com
 .amber.dornavolt.com
 .birchpath.dornavolt.com
 .brookcrystal.dornavolt.com
@@ -2646,6 +2641,7 @@
 .safe.eaccelera.com
 .safe01.eaccelera.com
 .me-when-i-lie.eaglercraft.cc
+.httpdns.nie.easebar.com
 .adguard.easez.net
 .5656io.easterndns.com
 .aaaaaaaaaaaaaaaaa.easterndns.com
@@ -4255,6 +4251,7 @@
 .ns.net.kg
 .httpdns.n.netease.com
 .httpdns-sdk.n.netease.com
+.httpdns.nie.netease.com
 .audiobooks.netlibrary.click
 .abyssal-hunter.netlify.app
 .amongusinreallifesussus.netlify.app
@@ -4470,6 +4467,7 @@
 .httpdns.ocloud.oppomobile.com
 .httpdns.push.oppomobile.com
 .clashroyale.opticalize.com
+.jazz-band-goated.malam.or.id
 .dns.eu-frankfurt-1.oraclecloud.com
 .dns.uk-london-1.oraclecloud.com
 .dns.us-ashburn-1.oraclecloud.com
@@ -4903,6 +4901,8 @@
 .hi.ryuflowing.org
 .f1.dns.s3cure.me
 .doh.sa-sa.eu
+.pojkldfsdn.sdjkfnm.saahee.cn
+.scienceforkids.saahee.cn
 .ksd-resource.sababat.com
 .adguard.app.sabino.pro
 .pns2.sadraidc.com
@@ -5506,6 +5506,7 @@
 .dns.twnic.tw
 .adguard.twotigers.xyz
 .dns.txq.life
+.www-proxy.tykki.cyou
 .ad.tzockt.beer
 .blokuj.ujwie.co
 .nitter.ujwie.co
@@ -5862,7 +5863,6 @@
 .v22013121930515853.yourvserver.net
 .fei.youtop.top
 .dus.ysbs.uk
-.doh.yspv.ru
 .op.yt47v.cfd
 .dns.ytpom.ru
 .dns2.ytpom.ru
@@ -5961,7 +5961,6 @@
 .123417.xyz
 .123adsas.store
 .123anonymous.com
-.123app.info
 .123book.info
 .123book.org
 .123goproxy.com
@@ -6039,7 +6038,6 @@
 .260cf113f4b2df5946b13fe5d74a4ae3.top
 .268222219.xyz
 .27ssr.com
-.2805hammandrive.shop
 .281.info
 .283e2b0c6e2ee43a1c6db7121b08468fd9af6432.com
 .2a87.com
@@ -6663,6 +6661,7 @@
 .apinodes.net
 .apiserv.org
 .apivpn.io
+.apk-kuailian.com
 .aplusvpn.com
 .apolloskeep.com
 .aportvpn.com
@@ -7196,8 +7195,6 @@
 .bichvpn.ru
 .bienna.ru
 .bigbang.pics
-.bigdih.shop
-.bigdihuptheahh.buzz
 .bigma.org
 .bigmoney.cc
 .bigquerycdn.com
@@ -7279,7 +7276,6 @@
 .boccc.co
 .boda12306.com
 .bodvpn.com
-.bog-bot.cfd
 .boi9osyg1uwtyafn.com
 .boldridges.com
 .bolehvpn.net
@@ -7476,7 +7472,6 @@
 .canvasarts.org
 .capybaravpn.app
 .carebuzz.io
-.careersandjobs.org
 .careproxy.com
 .carnegle.com
 .carpetcouriers.com
@@ -7779,6 +7774,7 @@
 .corporationvpn.xyz
 .corsproxy.io
 .cosmohacker.space
+.counttimes.online
 .couplesow.com
 .coverproxy.com
 .covertproxy.com
@@ -7939,7 +7935,6 @@
 .dedvpn.blog
 .dedvpn.net
 .dedvpn.xyz
-.deep-henchman-excuse.cfd
 .deeper.network
 .deepstateplatypus.com
 .deepwebvpn.net
@@ -9093,6 +9088,7 @@
 .fotiaoqiang.vip
 .fotiaoqiang.xyz
 .fouwer.ru
+.foxyvpnshop.com
 .fproxy.net
 .fqmfwhpx.com
 .fqoqehwib.com
@@ -9605,7 +9601,6 @@
 .happproxya.com
 .happy-bean-roastery.com
 .happy-vpn.com
-.happydata.info
 .happykuailian.com
 .happykuailian.net
 .harbor-lane-bistro.com
@@ -12551,6 +12546,7 @@
 .proxystride.com
 .proxysupply.com
 .proxysurfing.org
+.proxytea.com
 .proxytime.net
 .proxytitan.com
 .proxytrue.xyz
@@ -12933,7 +12929,6 @@
 .safesurfer.io
 .safetysurf.net
 .safeunblock.com
-.safevpn.help
 .safevpnphone.xyz
 .safeweb.name
 .safing.io
@@ -14106,7 +14101,6 @@
 .ussecondline.com
 .uswebproxy.com
 .utopianpal.com
-.utube.cc
 .utyrqg.com
 .uubb.website
 .uuuu.loan
@@ -14529,7 +14523,6 @@
 .vpnool.com
 .vpnooo.com
 .vpnoverview.com
-.vpnpc.help
 .vpnpie.org
 .vpnplanet-free.ru
 .vpnplus.help
@@ -14772,6 +14765,7 @@
 .wiksa.com
 .wildflower-bistro.com
 .wilway.christmas
+.wilway.today
 .wimorala.ru
 .windowbook92.com
 .windscribe.com
@@ -14831,6 +14825,7 @@
 .wssht.to
 .wssss.shop
 .wtjfiij.com
+.wtools.eu
 .wtysublink.com
 .wuat2.xyz
 .wuli009821.net
@@ -15332,7 +15327,6 @@
 .ziyun.cyou
 .zjavr.cn
 .zjog12.site
-.zkcfi3szz.online
 .zlpa.loan
 .znselxsz.com
 .zoihvj9m.com

@@ -1448,6 +1448,7 @@
 .portchecktool.com
 .portfwd.com
 .portmap.host
+.portrelay.com
 .possessed.us
 .prettyweak.com
 .priamaakcia.sk
@@ -1822,6 +1823,7 @@
 .whyi.org
 .wicp.net
 .wicp.vip
+.wificam.org
 .wifizone.org
 .wikaba.com
 .wiki.gd

@@ -844,7 +844,6 @@
 .fra02.dnscry.pt
 .geg01.dnscry.pt
 .grr01.dnscry.pt
-.haf01.dnscry.pt
 .han01.dnscry.pt
 .hel01.dnscry.pt
 .hkg01.dnscry.pt
@@ -3017,7 +3016,6 @@
 .dns.youni.win
 .fei.youtop.top
 .dus.ysbs.uk
-.doh.yspv.ru
 .dns.ytpom.ru
 .dns2.ytpom.ru
 .dns.yu.dev
@@ -3187,7 +3185,6 @@
 .daverotaquio.net
 .dd44ru5ogao8vagvww.ru
 .dedidl.com
-.deep-henchman-excuse.cfd
 .deflectordns.com
 .dehb.ru
 .delgombe.be
