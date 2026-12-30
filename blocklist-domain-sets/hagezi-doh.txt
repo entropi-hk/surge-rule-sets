@@ -158,6 +158,7 @@
 .dns.acezy.top
 .adg.acrobyte.org
 .adguard.acrobyte.org
+.dns1.adblox.net
 .adl.adfilter.net
 .per.adfilter.net
 .syd.adfilter.net
@@ -851,7 +852,6 @@
 .hkg03.dnscry.pt
 .huv01.dnscry.pt
 .iah01.dnscry.pt
-.iev01.dnscry.pt
 .iev02.dnscry.pt
 .ind01.dnscry.pt
 .isb01.dnscry.pt
@@ -888,7 +888,6 @@
 .ott01.dnscry.pt
 .par01.dnscry.pt
 .pdx01.dnscry.pt
-.ped01.dnscry.pt
 .phx01.dnscry.pt
 .prg01.dnscry.pt
 .rdd01.dnscry.pt
@@ -3016,6 +3015,7 @@
 .dns.youni.win
 .fei.youtop.top
 .dus.ysbs.uk
+.doh.yspv.ru
 .dns.ytpom.ru
 .dns2.ytpom.ru
 .dns.yu.dev
@@ -3338,7 +3338,6 @@
 .ledns.eu
 .leecurrylawfirm.com
 .lelux.fi
-.lesuo.top
 .lewsha.lol
 .lifeisa.live
 .loadlow.me
@@ -3543,7 +3542,6 @@
 .xbcpb668.com
 .xbox-dns.ru
 .xenergy.cc
-.xholgm.top
 .xiaoxie.pro
 .xiaoxinhui.cn
 .xie.ke

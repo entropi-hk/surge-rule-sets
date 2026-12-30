@@ -747,7 +747,6 @@
 .from-wi.com
 .from-wv.com
 .from-wy.com
-.ftp.sh
 .ftp1.biz
 .ftpaccess.cc
 .ftpserver.biz
@@ -1352,6 +1351,7 @@
 .nufszone.com
 .o-r.kr
 .ocry.com
+.ods.org
 .oemdns.com
 .office-on-the.net
 .ohbah.com

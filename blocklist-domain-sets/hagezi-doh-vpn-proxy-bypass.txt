@@ -272,6 +272,7 @@
 .adg.acrobyte.org
 .adguard.acrobyte.org
 .vpn-android.adbl0ck.com
+.dns1.adblox.net
 .dns.adfreedns.org
 .dns.adguard.com
 .dns-family.adguard.com
@@ -702,14 +703,6 @@
 .dns4.bortus.io
 .doh.bortzmeyer.fr
 .cloudns.bosco.ovh
-.mathislif.e.bostoncareercounselor.com
-.g.eometryislife.bostoncareercounselor.com
-.sc.ienceislife.bostoncareercounselor.com
-.mathisl.ife.bostoncareercounselor.com
-.freedih.bostoncareercounselor.com
-.login.bostoncareercounselor.com
-.mathislife.bostoncareercounselor.com
-.school.bostoncareercounselor.com
 .studystuff.bostoncareercounselor.com
 .pakupaku.bounceme.net
 .lenz.bouncers4rent.com
@@ -4124,6 +4117,7 @@
 .croxyproxy.my.id
 .edns.my.id
 .jagoanip.my.id
+.netaver.my.id
 .ssl-proxy.my-addr.com
 .vds2380673.my-ihor.ru
 .api.my-miner.info
@@ -4598,7 +4592,6 @@
 .adgh-fj73eq29hrgf37278.peterge.de
 .adguard.peterge.de
 .dns.petqa.ru
-.1.petros-m.ir
 .adguard.pggns.de
 .dns.pgnhatrang.com
 .adguard.phil74.fr
@@ -4902,6 +4895,7 @@
 .f1.dns.s3cure.me
 .doh.sa-sa.eu
 .pojkldfsdn.sdjkfnm.saahee.cn
+.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 .scienceforkids.saahee.cn
 .ksd-resource.sababat.com
 .adguard.app.sabino.pro
@@ -5863,6 +5857,7 @@
 .v22013121930515853.yourvserver.net
 .fei.youtop.top
 .dus.ysbs.uk
+.doh.yspv.ru
 .op.yt47v.cfd
 .dns.ytpom.ru
 .dns2.ytpom.ru
@@ -5972,6 +5967,7 @@
 .123proxy.biz
 .123proxy.me
 .123sumo.net
+.123torr.com
 .123xhj.com
 .12vpn.help
 .12vpx.com
@@ -7299,6 +7295,7 @@
 .boowuu.com
 .borbgbfx.cc
 .borderlessvpn.io
+.bore.pub
 .boredomarcade.xyz
 .borisov.page
 .botclassic.com
@@ -7416,7 +7413,6 @@
 .bxvpn2.top
 .bxvpn5.top
 .byebyedpivpn.help
-.byevpn.help
 .byewall.com
 .bypassable.com
 .bypassed.wtf
@@ -7499,7 +7495,6 @@
 .caveaa.com
 .cavecn.com
 .caytitf.com
-.cb.gripe
 .ccave.com
 .ccavea.com
 .ccdns.services
@@ -8014,6 +8009,7 @@
 .dns4all.eu
 .dns4me.net
 .dns8.org
+.dnsbaru.id
 .dnsbycomodo.com
 .dnscry.pt
 .dnscrypt.ca
@@ -8533,6 +8529,7 @@
 .efanapi.com
 .efanccyun.org
 .efcloudvpn.com
+.effuz.cn
 .eglobaleducation.com
 .egorovna.su
 .ehbxkjhy.com
@@ -8940,7 +8937,6 @@
 .feherb.xyz
 .feiba.cyou
 .feihouyun.com
-.feijicloud.info
 .feijijiasu.net
 .feijiyunvpn.org
 .feilunvpn.com
@@ -9822,6 +9818,7 @@
 .hidethis.fun
 .hidethisip.net
 .hidevpn.help
+.hidevpn.info
 .hideway.eu
 .hideweb.org
 .hidexc.org
@@ -10001,7 +9998,6 @@
 .hotspotshield.com
 .hotspotvpn.com
 .hotstarproxy.com
-.hotvpn.help
 .houwangjiasu.com
 .hoverfc.com
 .howdy.id
@@ -10777,7 +10773,6 @@
 .kuailanzvpn.com
 .kuailian.cc
 .kuailian.dev
-.kuailian.im
 .kuailian.info
 .kuailian.io
 .kuailian.ooo
@@ -10808,6 +10803,7 @@
 .kuailianfast.com
 .kuailiangf.com
 .kuailiangw.cyou
+.kuailianivpn.com
 .kuailianjiasu.com
 .kuailianlets.com
 .kuailianletsvpn.com
@@ -10914,6 +10910,7 @@
 .leafbasin.com
 .leap.se
 .learn-math.space
+.learnatschool.study
 .learnbiologyquiz.win
 .learnbla.org
 .learnbridge.institute
@@ -10944,7 +10941,6 @@
 .leonoir.online
 .lerbix.xyz
 .les-vpn.com
-.lesuo.top
 .letlab.online
 .lets-connect-kuailian.com
 .lets-go-connect.com
@@ -11303,7 +11299,6 @@
 .mijoregner.de
 .mikatos.de
 .mikewaddick.com
-.mikrotikvpn.help
 .miku.hair
 .miku.lat
 .milanavpn.com
@@ -11823,7 +11818,6 @@
 .novayjr9g.info
 .novproxy.com
 .nowcache.com
-.nowgg.cfd
 .nowhiteflags.xyz
 .nowvpn.pro
 .noxcrow.net
@@ -11923,6 +11917,7 @@
 .omqpguha.com
 .onards.am
 .onconnect.info
+.ondevicevpn.xyz
 .onecat.cloud
 .onecat01-ltya8xek.top
 .onecat02-03lkvnye.top
@@ -12119,6 +12114,7 @@
 .peer2profit.global
 .peer2profit.in
 .peets.pro
+.peiqiangw.com
 .peiqianjc.com
 .pendrawer.com
 .penrepair.us
@@ -12518,6 +12514,7 @@
 .proxyrack.com
 .proxyrepublic.com
 .proxyrise.com
+.proxyrooms.com
 .proxyroxy.net
 .proxys.io
 .proxysan.info
@@ -13624,7 +13621,6 @@
 .thehoney.net
 .thehoneyponger.org
 .thejungla.com
-.themathoffun.xyz
 .themebm.com
 .thenotionplus.top
 .thenuke.org
@@ -14454,6 +14450,7 @@
 .vpnid.lol
 .vpnifyapp.com
 .vpnifyultra.xyz
+.vpnimus.com
 .vpnincloud.com
 .vpnindex.net
 .vpnindia.help
@@ -14601,6 +14598,7 @@
 .vpnunlimitedapp.com
 .vpnuse.com
 .vpnv.cc
+.vpnv2ray.com
 .vpnv6.com
 .vpnventure.xyz
 .vpnvip.com
@@ -14881,7 +14879,6 @@
 .xhj1314.com
 .xhj777.com
 .xhjpro.com
-.xholgm.top
 .xianmfenglinktools.com
 .xianxinhn.xyz
 .xianyujsq.com
