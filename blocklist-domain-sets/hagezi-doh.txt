@@ -1126,7 +1126,6 @@
 .dns.edc-pws.com
 .dns.eddi.net
 .doh.eddi.net
-.dns.edgeburnmedia.com
 .dns.edgeworkssystems.ca
 .doh.edifiels.ru
 .dns.edison42.dev
@@ -1492,7 +1491,6 @@
 .dns.housedenolf.be
 .freemnt.hpitto.com
 .doh.hshkf.com
-.dns.hshoe.cn
 .pub.hsuan.ink
 .dnsguard.hte.vn
 .dns.huanmave.cc
@@ -3015,7 +3013,6 @@
 .dns.youni.win
 .fei.youtop.top
 .dus.ysbs.uk
-.doh.yspv.ru
 .dns.ytpom.ru
 .dns2.ytpom.ru
 .dns.yu.dev
@@ -3081,6 +3078,7 @@
 .220913.xyz
 .233py.com
 .315201.xyz
+.3dcosas.xyz
 .3dns.eu
 .3jjxxl.tech
 .51576162.ru
@@ -3382,7 +3380,6 @@
 .msudom.com
 .muxyuji.ru
 .myadg.ru
-.myatris.sbs
 .mydevpn.eu
 .mysolod.xyz
 .myv2ray.cn

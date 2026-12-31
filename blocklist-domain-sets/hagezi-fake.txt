@@ -1605,7 +1605,6 @@
 .brennholz-pellets.com
 .brennholz-quelle.de
 .brennholz-wieslohn.de
-.brennholz-world.at
 .brennholzanhanger.de
 .brennholzauswahl.de
 .brennholzbestpreis.com
@@ -1621,6 +1620,7 @@
 .brennholzhochwald-de.com
 .brennholzhof-marktzeuln.de
 .brennholzkamin.de
+.brennholzlager.com
 .brennholzmeister.de
 .brennholzmuscheid.com
 .brennholzrupp.de
@@ -1691,6 +1691,7 @@
 .buerozauber.de
 .buestyle.com
 .buffaloskorsverige.com
+.buildmaterialstore.com
 .buislearny.com
 .bullbittrade.com
 .bullplay.de
@@ -1881,6 +1882,7 @@
 .cgystuby.shop
 .chacos.at
 .chaitox.com
+.chaletwelt.com
 .champion-bulldoggen.com
 .champion-polska.pl
 .championclchile.com
@@ -3185,6 +3187,7 @@
 .filmsuitve.com
 .filzkunstwerkstatt.de
 .fin-tradix.com
+.finalatransports.com
 .finalize-onlineagora.org
 .finalonline.store
 .finance-futur.com
@@ -3423,7 +3426,6 @@
 .gamesmania.shop
 .gamespoolsgel.com
 .gamestopde.com
-.gamestopland.com
 .gameverkauf.de
 .gamifo.com
 .gaming-experte-de.com
@@ -3779,6 +3781,7 @@
 .good-pills.com
 .good-whiskey.com
 .goodensolarenergylimited.com
+.goodersatzteileshop.com
 .goodguanvs.click
 .goodideatrade.com
 .goodotisnop.click
@@ -3992,6 +3995,7 @@
 .happykidtoys.ru
 .harderex.com
 .hardwaretoolzone.de
+.hardwarewelt.com
 .hardwarewerkzeugshop.com
 .harithasolar.com
 .harleydavidsons.at
@@ -4986,7 +4990,6 @@
 .kidgames.life
 .kids-craft.de
 .kiezstoff.shop
-.kilowen.com
 .kinderbetreuungsgeldportal.at
 .kindergarten-supplies.com
 .kindergarten-waldenrath.de
@@ -5670,6 +5673,7 @@
 .marktpro.de
 .marktsmart.de
 .markvexo-ai.com
+.markvexoki.at
 .marmot-deutschland.de
 .martin-luther-kindergarten-arnsberg.de
 .marvelcasino-online.de
@@ -5926,6 +5930,7 @@
 .mizuno-hungary.com
 .mizunode.com
 .mizunonorway.com
+.mizunos.de
 .mkc-invest.com
 .mkdfx.fr
 .mkentertainment.nl
@@ -6127,7 +6132,6 @@
 .mtbcapitals.com
 .mto-service.com
 .muckbootdanmark.com
-.muckbootsosterreich.at
 .muckbootsoutletstore.de
 .muckbootssverige.com
 .mudanzasideal.com
@@ -7021,7 +7025,6 @@
 .premiumbrennholz.com
 .premiumedelnicetrachtenmo.shop
 .premiumfeuer.com
-.premiumholzhandel.pl
 .presentpanda.de
 .preshop-online.com
 .presseausweis-beantragen.at
@@ -7412,7 +7415,6 @@
 .robinienmoebel.de
 .robo-center.com
 .robo-center.de
-.roborockosterreich.at
 .roborocks.de
 .robot-tonde-aspir.com
 .robotikstore.com
@@ -8017,7 +8019,6 @@
 .solixal.com
 .sollivanshop.com
 .solofa.de
-.solovair.at
 .solovairbelgium.net
 .solovairbrasil.com
 .solovaircanada.net
@@ -8345,7 +8346,6 @@
 .supraschuheonlineshop.de
 .suprashoescanada.com
 .suscap-ag.de
-.suveneoutlet.com
 .suxxessfx.com
 .svitla-vip.co
 .svojaljekarna.hr
@@ -8848,6 +8848,7 @@
 .trustmedz.com
 .trustonlinepharmacy.com
 .trustpharm.to
+.trustpharmsonline.com
 .trustss.com
 .trustydealmarket.com
 .truuly.de

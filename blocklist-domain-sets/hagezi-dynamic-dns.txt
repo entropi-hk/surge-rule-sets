@@ -90,7 +90,6 @@
 .404.mn
 .416nvr.com
 .4dq.com
-.4khdcamera.com
 .4mydomain.com
 .4nmn.com
 .4pu.com
@@ -747,6 +746,7 @@
 .from-wi.com
 .from-wv.com
 .from-wy.com
+.ftp.sh
 .ftp1.biz
 .ftpaccess.cc
 .ftpserver.biz
@@ -1518,6 +1518,7 @@
 .sannon-stamm.com
 .saves-the-whales.com
 .scay.net
+.schrottspiele.de
 .scieron.com
 .scottlewisonline.com
 .scottstreit.com
@@ -1569,7 +1570,6 @@
 .serverpit.com
 .serverthuis.com
 .servesarcasm.com
-.serveto.me
 .serveuser.com
 .serveusers.com
 .servevent.com
